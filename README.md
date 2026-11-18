@@ -19,6 +19,14 @@
   alternate names i answer to are..ㅤ ﹐ Davey, Pluto, Paul, David, Leo... 
   <br/>
   i'm a Rick Dalton fictionkin ⁽ᶜᵃˢᵘᵃˡˡʸ⁾ if doubles or sourcemates even exist, id love to see one.
+
+  <br/>
+  </details>
+  <p align=center> <details open> <summary>  ㅤㅤㅤ ㅤㅤㅤ ㅤㅤㅤ ㅤㅤㅤkinlist!ㅤ^^ </summary>
+     ㅤㅤㅤ ㅤㅤㅤ ㅤㅤㅤ- Rick Dalton -> Once Upon a Time... in Hollywood **highest kin <br/>
+     ㅤㅤㅤ ㅤㅤㅤ ㅤㅤㅤ- Alpha Dave Strider -> Homestuck <br/>
+     ㅤㅤㅤ ㅤㅤㅤ ㅤㅤㅤ- Billy Costigan -> The Departed <br/>
+     ㅤㅤㅤ ㅤㅤㅤ ㅤㅤㅤ- Finn Mertens -> Adventure Time <br/>
 </details>
 <br/>
 <p align=center> <details open><summary> interacting with me,,^^</summary>
