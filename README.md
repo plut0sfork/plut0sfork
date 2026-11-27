@@ -26,7 +26,7 @@
      ㅤㅤㅤ ㅤㅤㅤ ㅤㅤㅤ- Rick Dalton -> Once Upon a Time... in Hollywood **highest kin <br/>
      ㅤㅤㅤ ㅤㅤㅤ ㅤㅤㅤ- Alpha Dave Strider -> Homestuck <br/>
      ㅤㅤㅤ ㅤㅤㅤ ㅤㅤㅤ- Billy Costigan -> The Departed <br/>
-     ㅤㅤㅤ ㅤㅤㅤ ㅤㅤㅤ- Finn Mertens -> Adventure Time <br/>
+    
 </details>
 <br/>
 <p align=center> <details open><summary> interacting with me,,^^</summary>
