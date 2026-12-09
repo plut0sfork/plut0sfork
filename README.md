@@ -13,7 +13,7 @@
 <br/>
 
 <p align=center> <details open> <summary>  more on meㅤ,, </summary>
-  i'mㅤㅤ 1⃣  8⃣ㅤㅤ. im a tumblr-based digital artist,, ㅤㅤㅤand i'm in culinary school... <br/>
+  i'mㅤㅤ 1⃣  8⃣ㅤㅤ. im a tumblr-based digital artist,, ㅤㅤ <br/>
  ㅤㅤㅤ i'm male, i use male nouns.. ㅤㅤi'm a bit socially inept, and probably autistic. 
   <br/> <br/> 
   alternate names i answer to are..ㅤ ﹐ Davey, Pluto, Paul, David, Leo... 
